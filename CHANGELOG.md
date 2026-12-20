@@ -1,3 +1,26 @@
+## 4.5.0-beta.5 (2026-12-20)
+
+### Fix
+
+- force libffi-8.dll in pyinstaller to use python's version and not rely on PATH
+- handle TimeoutErrors for get_workshop_item_info and get_product_info
+- properly notify user if .NET runtime 10 is missing
+
+## 4.5.0-beta.4 (2026-12-19)
+
+### Feat
+
+- replace UGC ID resolving with steamkit
+- replace get_product_info with Steamkit (full Steamkit integration WIP)
+
+### Fix
+
+- remove steamkit2 assert (redundant)
+
+### Perf
+
+- use a GET request instead of CDNClient for getting Content Server URL
+
 ## 4.5.0-beta.3 (2026-11-17)
 
 ## 4.5.0-beta.2 (2026-10-26)
